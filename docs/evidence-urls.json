@@ -69,7 +69,7 @@
     },
     {
       "name": "Hermes skill installation",
-      "url": "https://github.com/NousResearch/hermes-agent/blob/main/website/docs/guides/work-with-skills.md",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills",
       "expected_statuses": [
         200
       ],
@@ -81,7 +81,7 @@
       "domain_tag": "hermes-agent",
       "source_type": "official_docs",
       "status": "active",
-      "last_verified": "2026-08-16"
+      "last_verified": "2026-12-12"
     },
     {
       "name": "OpenCode skill discovery",
