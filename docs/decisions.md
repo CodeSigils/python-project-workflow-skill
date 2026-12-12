@@ -15,6 +15,10 @@ status, or a source that is not registered. Each decision is enabled by a
 finding in [`research/index.md`](research/index.md); consult that record and this
 log before researching a covered concern again.
 
+## Open follow-ups
+
+- **2026-12-12 — Refresh Codex/OpenCode evidence URLs/verification stamps (low risk, no breakage).** `docs/evidence-urls.json` entries `Codex skill discovery` (`https://learn.chatgpt.com/docs/build-skills.md`) and `OpenCode skill discovery` (`https://opencode.ai/v2/docs/skills`) currently return 200 and satisfy required anchors, but `last_verified` is `2026-08-16`. Refresh `last_verified` (and URLs/anchors only if drift is observed) during the next evidence-touching change; confirm with `python3 scripts/verify-urls.py`. URLs are manifest-only today (README Quick Start shows paths, not these URLs); no runtime/skill-content change needed.
+
 ## Decision: CI installs uv with the official pinned action
 
 - ID: D1
