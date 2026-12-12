@@ -17,7 +17,7 @@ log before researching a covered concern again.
 
 ## Open follow-ups
 
-- **2026-12-12 — Refresh Codex/OpenCode evidence URLs/verification stamps (low risk, no breakage).** `docs/evidence-urls.json` entries `Codex skill discovery` (`https://learn.chatgpt.com/docs/build-skills.md`) and `OpenCode skill discovery` (`https://opencode.ai/v2/docs/skills`) currently return 200 and satisfy required anchors, but `last_verified` is `2026-08-16`. Refresh `last_verified` (and URLs/anchors only if drift is observed) during the next evidence-touching change; confirm with `python3 scripts/verify-urls.py`. URLs are manifest-only today (README Quick Start shows paths, not these URLs); no runtime/skill-content change needed.
+- **2026-12-12 — Refresh stale evidence verification stamps (low risk, no breakage observed).** `docs/evidence-urls.json` entries `Codex skill discovery` and `OpenCode skill discovery` (`last_verified` 2026-08-16) were spot-checked on 2026-12-12 (200 + required anchors OK). Other manifest entries also still carry `last_verified` 2026-08-16 (`Agent Skills specification`, `Claude Code skill discovery`, `Gemini CLI skill discovery`, `Python packaging user guide`, `Python project workflow repository`) and were not re-verified in this pass. Refresh `last_verified` (and URLs/anchors only if drift is observed) during the next evidence-touching change; confirm with `python3 scripts/verify-urls.py`. Affected URLs are manifest-only today (README Quick Start shows paths, not these URLs); no runtime/skill-content change needed.
 
 ## Decision: CI installs uv with the official pinned action
 
